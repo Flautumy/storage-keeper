@@ -1,0 +1,420 @@
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Signer #1 certificate SHA-256 digest: d175dd8bd9c817599fcaa30f5d303f9c7c73ad549326a6baba759a8534ffe83d
+Windows JDK 17
+PASS 1  only inactive old cache patterns inside public package folders
+PASS 2  active and archived packages protected
+PASS 3  renamed JPEG and text protected
+PASS 4  fake APK not classified by extension alone
+PASS 5  recorded removal matched exactly
+PASS 6  missing evidence marked uncertain
+PASS 7  event-driven scan limited to exact package
+PASS 8  user file exclusion applies to event
+PASS 9  user directory exclusion applies to scan
+PASS 10  recent and unknown timestamps protected
+PASS 11  cancel before modifying files
+PASS 12  reinstall blocks move
+PASS 13  staging moves without deleting
+PASS 14  journal survives restart
+PASS 15  indexed trash not reported as orphan
+PASS 16  recycle folders excluded
+PASS 17  reinstall blocks purge
+PASS 18  reinstall blocks restoration into an active app
+PASS 19  blocked restore preserves journal and trash
+PASS 20  no overwrite during restore
+PASS 21  restore conflict preserves both
+PASS 22  restore identical
+PASS 23  confirmed purge cleans journal
+PASS 24  same size and prefix but different tail excluded
+PASS 25  read-only folder totals exclude application directories
+PASS 26  protected original never used to suggest duplicate deletion
+PASS 27  keep protected camera copy
+PASS 28  same timestamp and size substitution rejected
+PASS 29  changed retained original blocks purge
+PASS 30  lost retained original blocks purge
+PASS 31  unrelated and last copies safe
+PASS 32  estimate recognizes compressible data
+PASS 33  no proposal for incompressible data
+PASS 34  skip compressed media
+PASS 35  no game app directory compression
+PASS 36  never compress a nested chat folder
+PASS 37  minimum size
+PASS 38  refuse to overwrite existing archive
+PASS 39  verified compression releases bytes
+PASS 40  recognize our archive on next scan
+PASS 41  ZIP restoration collision blocked
+PASS 42  ZIP round trip lossless
+PASS 43  corrupt ZIP blocked
+PASS 44  damaged archive kept for recovery
+PASS 45  reinstall has no private journal
+PASS 46  lost file recovered from folder pattern
+PASS 47  recovery cannot overwrite newer file
+PASS 48  recovery only restores in parent directory
+PASS 49  ignore arbitrary hidden folders
+PASS 50  reject path traversal ZIP
+PASS 51  boundary outside root
+PASS 52  noncanonical paths refused
+PASS 53  personal document guard
+PASS 54  decimal units
+PASS 55  survivor moved after verification blocks deletion
+PASS 56  source remains after losing verified ZIP
+PASS 57  retained copy size changed during final check
+PASS 58  modified input cannot be removed after validation
+PASS 59  keep both files on late changes
+PASS 60  never delete a file as its own duplicate
+PASS 61  ignore unregistered work files
+PASS 62  block traversal in work journal
+PASS 63  reject job outside packing scope
+PASS 64  refuse other work directories
+PASS 65  identify interrupted compression after restart
+PASS 66  reject work changed after review
+PASS 67  reject changed source
+PASS 68  keep work when source metadata has changed
+PASS 69  reject tampered private record
+PASS 70  confirmed removal only touches the registered copy and its journal
+PASS 71  reject replaced work file
+PASS 72  never offer a same-name substitute
+PASS 73  Glide: exact expired interrupted write
+PASS 74  Glide: public Android/media layout
+PASS 75  Glide: reject private and nested paths
+PASS 76  Glide: reject traversal and owner mismatch
+PASS 77  Glide: protect com.tencent.mm
+PASS 78  Glide: protect com.tencent.mobileqq
+PASS 79  Glide: protect com.oplus.systemservice
+PASS 80  Glide: protect com.android.systemui
+PASS 81  Glide: protect com.google.android.apps.messaging
+PASS 82  Glide: protect com.alibaba.android.rimet
+PASS 83  Glide: protect org.telegram.messenger
+PASS 84  Glide: exact lowercase key, index and extension
+PASS 85  Glide: missing arguments fail closed
+PASS 86  Glide: missing, recent, stale or future removal event
+PASS 87  Glide: one full day after uninstall
+PASS 88  Glide: protect write younger than 14 days
+PASS 89  Glide: exact 14 day boundary
+PASS 90  Glide: active journal vetoes old artifact
+PASS 91  Glide: journal must predate uninstall
+PASS 92  Glide: no attribution beyond 90 days
+PASS 93  Glide: journal required
+PASS 94  Glide: evaluate final state per key in a compacted journal
+PASS 95  Glide: reject incomplete, resolved or malformed log 0
+PASS 96  Glide: reject incomplete, resolved or malformed log 1
+PASS 97  Glide: reject incomplete, resolved or malformed log 2
+PASS 98  Glide: reject incomplete, resolved or malformed log 3
+PASS 99  Glide: reject incomplete, resolved or malformed log 4
+PASS 100  Glide: reject incomplete, resolved or malformed log 5
+PASS 101  Glide: reject incomplete, resolved or malformed log 6
+PASS 102  Glide: reject incomplete, resolved or malformed log 7
+PASS 103  Glide: reject incomplete, resolved or malformed log 8
+PASS 104  Glide: reject incomplete, resolved or malformed log 9
+PASS 105  Glide: reject incomplete, resolved or malformed log 10
+PASS 106  Glide: reject incomplete, resolved or malformed log 11
+PASS 107  Glide: reject incomplete, resolved or malformed log 12
+PASS 108  Glide: reject incomplete, resolved or malformed log 13
+PASS 109  Glide: reject incomplete, resolved or malformed log 14
+PASS 110  Glide: reject incomplete, resolved or malformed log 15
+PASS 111  Glide: oversized journal ignored
+PASS 112  Glide: conflict journal.tmp
+PASS 113  Glide: conflict journal.bkp
+PASS 114  Glide: conflict journal.bak
+PASS 115  Glide: conflict abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789.0
+PASS 116  Glide: protect text even in a verified directory
+PASS 117  Glide: protect image signatures despite journal evidence
+PASS 118  Glide: skip oversized payload
+PASS 119  Glide: positive control before link tests
+SKIP Glide symlink test: link creation unavailable
+PASS 120  numbered identical APK downloads only, including APKs below 1 MB
+PASS 121  unnumbered APK must remain the anchor
+PASS 122  unnumbered APK must remain the anchor
+PASS 123  case-insensitive folder exclusion
+PASS 124  protected original prevents automatic cleanup
+PASS 125  no quick files if media metadata query failed
+PASS 126  marked original unavailable for comparison
+PASS 127  marked candidate excluded
+PASS 128  recent download excluded even if bytes match
+PASS 129  manual files, arbitrary temp data, folders, backups and mismatched APKs cannot enter one tap
+PASS 130  personal directories are never removal targets
+PASS 131  sensitive paths excluded
+PASS 132  personal directories are never removal targets
+PASS 133  sensitive paths excluded
+PASS 134  personal directories are never removal targets
+PASS 135  sensitive paths excluded
+PASS 136  personal directories are never removal targets
+PASS 137  sensitive paths excluded
+PASS 138  personal directories are never removal targets
+PASS 139  sensitive paths excluded
+PASS 140  ordinary public document copy stays available for manual review
+PASS 141  protection added after scan blocks staging
+PASS 142  reopen journal and isolate newest batch
+PASS 143  no batch id never includes ordinary trash
+PASS 144  new protection on retained path blocks permanent removal
+PASS 145  new parent protection blocks permanent removal
+PASS 146  undo affects this batch only, even with new protection
+PASS 147  confirmed release does not empty old trash
+PASS 148  retained original replaced with same-size content
+PASS 149  no files moved when comparison fails
+PASS 150  positive verified orphan write reaches the one-tap list
+PASS 151  a protected journal is never evidence
+PASS 152  reinstallation blocks verified cache
+PASS 153  cleared uninstall history blocks verified cache
+PASS 154  cache journal resolved between scan and action
+PASS 155  changed evidence leaves source and old journal untouched
+PASS 156  different tails need no full-file hash
+PASS 157  identical windows but different middle requires full validation
+PASS 158  read-only media pairs do not require hashing
+PASS 159  App review: hard links retain the source name, never count as extra space
+PASS 160  App review: current and legacy WeChat exports only, no private, hidden, cache, database or account paths
+PASS 161  App review: no matches from unrelated files
+PASS 162  App review: explicit ownership is additive, bounded to public storage and counted once
+PASS 163  App review: another package sees its own media and owned exports, not WeChat folders
+PASS 164  App review: marked paths and file or directory exclusions override attribution
+PASS 165  App review: small exports counted, public comparison files excluded from target size
+PASS 166  App review: 64 KiB inclusive, skip smaller pairs, unrelated groups and same-name impostors
+PASS 167  App review: renamed public copies use app sources, matching ends alone are insufficient
+PASS 168  App review: protected and marked comparison files never enter a pair
+PASS 169  App review: excluded anchors cannot turn two public files into an app match
+PASS 170  App review: two app locations plus two public copies produce three extra files
+PASS 171  App review: each extra path appears once and at least one app file is retained
+PASS 172  App review: cancellation aborts the scan
+PASS 173  App review: normal and cancelled scans preserve names, identities, times and content
+PASS 174  App review: eligible numbered download stays read-only until the caller attaches its evidence
+PASS 175  App review: numbered download with full-width parentheses
+PASS 176  App review: no unnumbered, renamed, nested, app-owned or non-download action
+PASS 177  App review: recent copy and older-than-source copy are comparison only
+PASS 178  App review: sensitive names and app-specific media anchors cannot authorize movement
+PASS 179  App review: an explicitly owned numbered download is not an extra to move
+PASS 180  App review: missing manual-action evidence blocks staging
+PASS 181  App review: reviewed moves require a batch id
+PASS 182  App review: another pair's evidence cannot be reused
+PASS 183  App review: newly protected source blocks reviewed move
+PASS 184  App review: newly protected download blocks reviewed move
+PASS 185  App review: denied actions preserve both files
+PASS 186  App review: changed target stamp invalidates candidate
+PASS 187  App review: stale selection cannot move a new download
+PASS 188  App review: same-size, same-time copy changed after selection
+PASS 189  App review: even matching replacements must match the reviewed digest
+PASS 190  App review: loss of the retained file protects the download
+PASS 191  App review: late source change during final policy check blocks rename
+PASS 192  App review: failed checks leave no active recycle entries
+PASS 193  App review: only the selected public copy moves, original and sibling stay intact
+PASS 194  App review: restart preserves reviewed batch and both paths
+PASS 195  App review: later protection vetoes permanent deletion
+PASS 196  App review: changed retained bytes block purge of the last matching copy
+PASS 197  App review: undo never overwrites a conflicting new download
+PASS 198  App review: blocked purge and undo keep the recovery record and both versions
+PASS 199  App review: undo restores exact reviewed bytes without modifying the changed source
+PASS 200  App review: confirmed purge affects only one reviewed download with a verified survivor
+ALL PASS: 200
+Android 16 x86_64, ART
+PASS 1  only inactive old cache patterns inside public package folders
+PASS 2  active and archived packages protected
+PASS 3  renamed JPEG and text protected
+PASS 4  fake APK not classified by extension alone
+PASS 5  recorded removal matched exactly
+PASS 6  missing evidence marked uncertain
+PASS 7  event-driven scan limited to exact package
+PASS 8  user file exclusion applies to event
+PASS 9  user directory exclusion applies to scan
+PASS 10  recent and unknown timestamps protected
+PASS 11  cancel before modifying files
+PASS 12  reinstall blocks move
+PASS 13  staging moves without deleting
+PASS 14  journal survives restart
+PASS 15  indexed trash not reported as orphan
+PASS 16  recycle folders excluded
+PASS 17  reinstall blocks purge
+PASS 18  reinstall blocks restoration into an active app
+PASS 19  blocked restore preserves journal and trash
+PASS 20  no overwrite during restore
+PASS 21  restore conflict preserves both
+PASS 22  restore identical
+PASS 23  confirmed purge cleans journal
+PASS 24  same size and prefix but different tail excluded
+PASS 25  read-only folder totals exclude application directories
+PASS 26  protected original never used to suggest duplicate deletion
+PASS 27  keep protected camera copy
+PASS 28  same timestamp and size substitution rejected
+PASS 29  changed retained original blocks purge
+PASS 30  lost retained original blocks purge
+PASS 31  unrelated and last copies safe
+PASS 32  estimate recognizes compressible data
+PASS 33  no proposal for incompressible data
+PASS 34  skip compressed media
+PASS 35  no game app directory compression
+PASS 36  never compress a nested chat folder
+PASS 37  minimum size
+PASS 38  refuse to overwrite existing archive
+PASS 39  verified compression releases bytes
+PASS 40  recognize our archive on next scan
+PASS 41  ZIP restoration collision blocked
+PASS 42  ZIP round trip lossless
+PASS 43  corrupt ZIP blocked
+PASS 44  damaged archive kept for recovery
+PASS 45  reinstall has no private journal
+PASS 46  lost file recovered from folder pattern
+PASS 47  recovery cannot overwrite newer file
+PASS 48  recovery only restores in parent directory
+PASS 49  ignore arbitrary hidden folders
+PASS 50  reject path traversal ZIP
+PASS 51  boundary outside root
+PASS 52  noncanonical paths refused
+PASS 53  personal document guard
+PASS 54  decimal units
+PASS 55  survivor moved after verification blocks deletion
+PASS 56  source remains after losing verified ZIP
+PASS 57  retained copy size changed during final check
+PASS 58  modified input cannot be removed after validation
+PASS 59  keep both files on late changes
+PASS 60  never delete a file as its own duplicate
+PASS 61  ignore unregistered work files
+PASS 62  block traversal in work journal
+PASS 63  reject job outside packing scope
+PASS 64  refuse other work directories
+PASS 65  identify interrupted compression after restart
+PASS 66  reject work changed after review
+PASS 67  reject changed source
+PASS 68  keep work when source metadata has changed
+PASS 69  reject tampered private record
+PASS 70  confirmed removal only touches the registered copy and its journal
+PASS 71  reject replaced work file
+PASS 72  never offer a same-name substitute
+PASS 73  Glide: exact expired interrupted write
+PASS 74  Glide: public Android/media layout
+PASS 75  Glide: reject private and nested paths
+PASS 76  Glide: reject traversal and owner mismatch
+PASS 77  Glide: protect com.tencent.mm
+PASS 78  Glide: protect com.tencent.mobileqq
+PASS 79  Glide: protect com.oplus.systemservice
+PASS 80  Glide: protect com.android.systemui
+PASS 81  Glide: protect com.google.android.apps.messaging
+PASS 82  Glide: protect com.alibaba.android.rimet
+PASS 83  Glide: protect org.telegram.messenger
+PASS 84  Glide: exact lowercase key, index and extension
+PASS 85  Glide: missing arguments fail closed
+PASS 86  Glide: missing, recent, stale or future removal event
+PASS 87  Glide: one full day after uninstall
+PASS 88  Glide: protect write younger than 14 days
+PASS 89  Glide: exact 14 day boundary
+PASS 90  Glide: active journal vetoes old artifact
+PASS 91  Glide: journal must predate uninstall
+PASS 92  Glide: no attribution beyond 90 days
+PASS 93  Glide: journal required
+PASS 94  Glide: evaluate final state per key in a compacted journal
+PASS 95  Glide: reject incomplete, resolved or malformed log 0
+PASS 96  Glide: reject incomplete, resolved or malformed log 1
+PASS 97  Glide: reject incomplete, resolved or malformed log 2
+PASS 98  Glide: reject incomplete, resolved or malformed log 3
+PASS 99  Glide: reject incomplete, resolved or malformed log 4
+PASS 100  Glide: reject incomplete, resolved or malformed log 5
+PASS 101  Glide: reject incomplete, resolved or malformed log 6
+PASS 102  Glide: reject incomplete, resolved or malformed log 7
+PASS 103  Glide: reject incomplete, resolved or malformed log 8
+PASS 104  Glide: reject incomplete, resolved or malformed log 9
+PASS 105  Glide: reject incomplete, resolved or malformed log 10
+PASS 106  Glide: reject incomplete, resolved or malformed log 11
+PASS 107  Glide: reject incomplete, resolved or malformed log 12
+PASS 108  Glide: reject incomplete, resolved or malformed log 13
+PASS 109  Glide: reject incomplete, resolved or malformed log 14
+PASS 110  Glide: reject incomplete, resolved or malformed log 15
+PASS 111  Glide: oversized journal ignored
+PASS 112  Glide: conflict journal.tmp
+PASS 113  Glide: conflict journal.bkp
+PASS 114  Glide: conflict journal.bak
+PASS 115  Glide: conflict abcdef0123456789abcdef0123456789abcdef0123456789abcdef0123456789.0
+PASS 116  Glide: protect text even in a verified directory
+PASS 117  Glide: protect image signatures despite journal evidence
+PASS 118  Glide: skip oversized payload
+PASS 119  Glide: positive control before link tests
+PASS 120  Glide: reject linked journal
+PASS 121  Glide: reject linked payload
+PASS 122  numbered identical APK downloads only, including APKs below 1 MB
+PASS 123  unnumbered APK must remain the anchor
+PASS 124  unnumbered APK must remain the anchor
+PASS 125  case-insensitive folder exclusion
+PASS 126  protected original prevents automatic cleanup
+PASS 127  no quick files if media metadata query failed
+PASS 128  marked original unavailable for comparison
+PASS 129  marked candidate excluded
+PASS 130  recent download excluded even if bytes match
+PASS 131  manual files, arbitrary temp data, folders, backups and mismatched APKs cannot enter one tap
+PASS 132  personal directories are never removal targets
+PASS 133  sensitive paths excluded
+PASS 134  personal directories are never removal targets
+PASS 135  sensitive paths excluded
+PASS 136  personal directories are never removal targets
+PASS 137  sensitive paths excluded
+PASS 138  personal directories are never removal targets
+PASS 139  sensitive paths excluded
+PASS 140  personal directories are never removal targets
+PASS 141  sensitive paths excluded
+PASS 142  personal directories are never removal targets
+PASS 143  sensitive paths excluded
+PASS 144  ordinary public document copy stays available for manual review
+PASS 145  protection added after scan blocks staging
+PASS 146  reopen journal and isolate newest batch
+PASS 147  no batch id never includes ordinary trash
+PASS 148  new protection on retained path blocks permanent removal
+PASS 149  new parent protection blocks permanent removal
+PASS 150  undo affects this batch only, even with new protection
+PASS 151  confirmed release does not empty old trash
+PASS 152  retained original replaced with same-size content
+PASS 153  no files moved when comparison fails
+PASS 154  positive verified orphan write reaches the one-tap list
+PASS 155  a protected journal is never evidence
+PASS 156  reinstallation blocks verified cache
+PASS 157  cleared uninstall history blocks verified cache
+PASS 158  cache journal resolved between scan and action
+PASS 159  changed evidence leaves source and old journal untouched
+PASS 160  different tails need no full-file hash
+PASS 161  identical windows but different middle requires full validation
+PASS 162  read-only media pairs do not require hashing
+SKIP hard link test: unavailable
+PASS 163  App review: current and legacy WeChat exports only, no private, hidden, cache, database or account paths
+PASS 164  App review: no matches from unrelated files
+PASS 165  App review: explicit ownership is additive, bounded to public storage and counted once
+PASS 166  App review: another package sees its own media and owned exports, not WeChat folders
+PASS 167  App review: marked paths and file or directory exclusions override attribution
+PASS 168  App review: small exports counted, public comparison files excluded from target size
+PASS 169  App review: 64 KiB inclusive, skip smaller pairs, unrelated groups and same-name impostors
+PASS 170  App review: renamed public copies use app sources, matching ends alone are insufficient
+PASS 171  App review: protected and marked comparison files never enter a pair
+PASS 172  App review: excluded anchors cannot turn two public files into an app match
+PASS 173  App review: two app locations plus two public copies produce three extra files
+PASS 174  App review: each extra path appears once and at least one app file is retained
+PASS 175  App review: cancellation aborts the scan
+PASS 176  App review: normal and cancelled scans preserve names, identities, times and content
+PASS 177  App review: eligible numbered download stays read-only until the caller attaches its evidence
+PASS 178  App review: numbered download with full-width parentheses
+PASS 179  App review: no unnumbered, renamed, nested, app-owned or non-download action
+PASS 180  App review: recent copy and older-than-source copy are comparison only
+PASS 181  App review: sensitive names and app-specific media anchors cannot authorize movement
+PASS 182  App review: an explicitly owned numbered download is not an extra to move
+PASS 183  App review: missing manual-action evidence blocks staging
+PASS 184  App review: reviewed moves require a batch id
+PASS 185  App review: another pair's evidence cannot be reused
+PASS 186  App review: newly protected source blocks reviewed move
+PASS 187  App review: newly protected download blocks reviewed move
+PASS 188  App review: denied actions preserve both files
+PASS 189  App review: changed target stamp invalidates candidate
+PASS 190  App review: stale selection cannot move a new download
+PASS 191  App review: same-size, same-time copy changed after selection
+PASS 192  App review: even matching replacements must match the reviewed digest
+PASS 193  App review: loss of the retained file protects the download
+PASS 194  App review: late source change during final policy check blocks rename
+PASS 195  App review: failed checks leave no active recycle entries
+PASS 196  App review: only the selected public copy moves, original and sibling stay intact
+PASS 197  App review: restart preserves reviewed batch and both paths
+PASS 198  App review: later protection vetoes permanent deletion
+PASS 199  App review: changed retained bytes block purge of the last matching copy
+PASS 200  App review: undo never overwrites a conflicting new download
+PASS 201  App review: blocked purge and undo keep the recovery record and both versions
+PASS 202  App review: undo restores exact reviewed bytes without modifying the changed source
+PASS 203  App review: confirmed purge affects only one reviewed download with a verified survivor
+ALL PASS: 203
+SQLite
+PASS new package keeps its own 24 MB total / 10 MB cache growth
+PASS manual refreshes are compacted without losing the first reading
+PASS reinstall starts a separate history
+PASS old records are excluded from the rolling growth window
+PASS a delayed daily sample still detects growth after 24 h 1 min
+PASS a reading in the regular 24 h window takes precedence
+PASS simulated month rolls off and older points downsample
